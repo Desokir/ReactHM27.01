@@ -1,0 +1,52 @@
+#card {
+    width: 220px;
+    padding: 10px;
+    border: 3px solid black;
+    display: flex;
+  flex-direction: column;
+  overflow: hidden;
+    flex-wrap: wrap;
+}
+#action
+{
+  background-color: red;
+  width: 50px;
+  border-radius: 20%;
+  color: white;
+
+}
+#forever {
+    width: 24px;
+     margin-left: 200px;
+}
+#vesy
+{
+    width: 24px;
+   margin-left: 200px;
+   
+}
+#main
+{
+    width: 183px;
+ 
+}
+#korzina
+{
+    width: 20px;
+}
+#rozprodah {
+    width: 48px;
+    display: flex;
+    top: 20px;
+}
+#smart
+{
+    width: 70px;
+}
+#card img {
+    
+}
+
+#container {
+   
+}

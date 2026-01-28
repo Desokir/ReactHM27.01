@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="main.css">
+
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+
+   <script type="text/babel">
+function Card1(props) {
+    return (
+        <div id="card">
+            <p id="action">{props.action}</p>
+            <img id="forever" src={props.img1} alt="No image"  />
+            <img id="vesy" src={props.img2} alt="No image1"  />
+            <img id="main" src={props.img3} alt="No image1"  />
+            <img id="rozprodah" src={props.img4} alt="No image1"  />
+            <h2>{props.name}</h2>
+            <h2>
+                     {props.price}</h2>
+            <img id="korzina" src={props.img6} alt="No image1"  />
+            <p id="dostavka">{props.dostavka}</p>
+            <img id="smart" src={props.img5} alt="noimage" />
+            <p id="B">{props.b}</p>
+            <p id="free">{props.free}</p>
+        </div>
+    );
+
+}
+
+
+
+function CardGroup() {
+    return (
+        <div id="container">
+        <Card1 action="Акція" img1="4386692.png" img2="2.png" img3="3.webp" img4="4.png" name="Ноутбук Acer Nitro V 15 ANV15-52-59XE"
+         price="51 999 ₴" img6="6.png" dostavka="Безкоштовна доставка" img5="5.png" b="Б" free="+499 бонусних ₴"/>
+       
+        </div>
+    );
+}
+</script>
+</head>
+
+<body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+ReactDOM.createRoot(document.getElementById("root")).render(
+    <CardGroup />
+);
+</script>
+
+</body>
+
+</html>
